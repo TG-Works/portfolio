@@ -1,2 +1,5 @@
-# portfolio
-TG Works · Mechanical design, fabrication and test engineering in photos and CAD renders.
+# TG Works
+
+Mechanical design, vehicle builds and test engineering.
+
+[View the portfolio](https://tg-works.github.io/portfolio/)
